@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://getdueto.com/sitemap.xml
